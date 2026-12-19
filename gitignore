@@ -1,0 +1,23 @@
+# ASL datasets
+ASL_Data/
+ASL_Data_2Hands/
+Processed_Data/
+
+# Machine learning files
+*.npy
+*.npz
+*.task
+*.keras
+*.h5
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Credentials
+.env
+.wakatime.cfg
